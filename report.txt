@@ -1,0 +1,15 @@
+PROJECT ASTRA
+========================================
+
+Target : WASP-18
+Mission : TESS
+
+Data Points : 18299
+Observation Span : 27.41 days
+Minimum Flux : 47158.6171875
+Maximum Flux : 47891.2265625
+Best Period : 0.47089264116530444 d
+
+Scientific Interpretation
+-------------------------
+Short-period variable or ultra-short period candidate.
